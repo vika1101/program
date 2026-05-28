@@ -1,0 +1,14 @@
+{
+  "length": 82,
+  "width": 50,
+  "height": 44,
+  "base_thickness": 12,
+  "rear_wall": 12,
+  "hole_diameter": 16,
+  "hole_center_height": 31,
+  "slot_width": 12,
+  "slot_depth": 25,
+  "rib_thickness": 8,
+  "scale": "1:1",
+  "material": "Сталь 45"
+}

@@ -1,0 +1,7 @@
+(load "../autocad_lisp/parametric_drawings.lsp")
+PBRACKET
+PDISK
+PSHAFT
+PFLANGE
+_ZOOM
+_E

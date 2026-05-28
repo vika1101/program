@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="8.000" y="8.000" width="281.000" height="194.000" stroke="black" stroke-width="0.32" fill="none"/>
+<rect x="180.000" y="174.000" width="109.000" height="28.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="180.000" y1="194.000" x2="289.000" y2="194.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="180.000" y1="186.000" x2="289.000" y2="186.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="214.000" y1="202.000" x2="214.000" y2="174.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="250.000" y1="202.000" x2="250.000" y2="174.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="182.000" y="180.800" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="400" text-anchor="start" fill="black">Назва</text>
+<text x="216.000" y="180.800" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">Диск пазовий</text>
+<text x="182.000" y="189.300" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="400" text-anchor="start" fill="black">Позначення</text>
+<text x="216.000" y="189.300" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">ДП-02.00.001</text>
+<text x="182.000" y="197.800" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="400" text-anchor="start" fill="black">Масштаб</text>
+<text x="216.000" y="197.800" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">1:2</text>
+<text x="252.000" y="189.300" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="400" text-anchor="start" fill="black">Матеріал</text>
+<text x="252.000" y="197.800" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">Сталь 40Х</text>
+<text x="148.500" y="17.000" font-family="Arial, Helvetica, sans-serif" font-size="4.000" font-weight="700" text-anchor="middle" fill="black">Параметричне креслення пазового диска</text>
+<circle cx="126.000" cy="104.000" r="61.200" stroke="black" stroke-width="0.55" fill="none"/>
+<circle cx="126.000" cy="104.000" r="13.600" stroke="black" stroke-width="0.55" fill="none"/>
+<line x1="56.800" y1="104.000" x2="195.200" y2="104.000" stroke="black" stroke-width="0.32" fill="none" stroke-dasharray="5 2"/>
+<line x1="126.000" y1="173.200" x2="126.000" y2="34.800" stroke="black" stroke-width="0.32" fill="none" stroke-dasharray="5 2"/>
+<polygon points="128.910,72.856 131.250,47.805 120.750,47.805 123.090,72.856" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="116.770,74.113 109.346,50.073 99.644,54.092 111.393,76.340" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="106.035,79.920 89.976,60.551 82.551,67.976 101.920,84.035" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="98.340,89.393 76.092,77.644 72.073,87.346 96.113,94.770" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="94.856,101.090 69.805,98.750 69.805,109.250 94.856,106.910" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="96.113,113.230 72.073,120.654 76.092,130.356 98.340,118.607" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="101.920,123.965 82.551,140.024 89.976,147.449 106.035,128.080" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="111.393,131.660 99.644,153.908 109.346,157.927 116.770,133.887" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="123.090,135.144 120.750,160.195 131.250,160.195 128.910,135.144" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="135.230,133.887 142.654,157.927 152.356,153.908 140.607,131.660" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="145.965,128.080 162.024,147.449 169.449,140.024 150.080,123.965" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="153.660,118.607 175.908,130.356 179.927,120.654 155.887,113.230" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="157.144,106.910 182.195,109.250 182.195,98.750 157.144,101.090" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="155.887,94.770 179.927,87.346 175.908,77.644 153.660,89.393" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="150.080,84.035 169.449,67.976 162.024,60.551 145.965,79.920" stroke="black" stroke-width="0.55" fill="none"/>
+<polygon points="140.607,76.340 152.356,54.092 142.654,50.073 135.230,74.113" stroke="black" stroke-width="0.55" fill="none"/>
+<text x="126.000" y="180.200" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="400" text-anchor="middle" fill="black">Головний вигляд</text>
+<line x1="64.800" y1="42.800" x2="64.800" y2="28.800" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="187.200" y1="42.800" x2="187.200" y2="28.800" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="64.800" y1="28.800" x2="187.200" y2="28.800" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="187.200,28.800 185.569,28.039 185.569,29.561" fill="black" stroke="black" stroke-width="0.1"/>
+<line x1="187.200" y1="28.800" x2="64.800" y2="28.800" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="64.800,28.800 66.431,29.561 66.431,28.039" fill="black" stroke="black" stroke-width="0.1"/>
+<text x="126.000" y="26.600" font-family="Arial, Helvetica, sans-serif" font-size="2.800" font-weight="400" text-anchor="middle" fill="black">Ø180</text>
+<line x1="151.936" y1="94.560" x2="138.780" y2="99.349" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="138.780,99.349 140.573,99.505 140.053,98.076" fill="black" stroke="black" stroke-width="0.1"/>
+<line x1="151.936" y1="94.560" x2="149.000" y2="90.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="151.000" y="90.000" font-family="Arial, Helvetica, sans-serif" font-size="2.900" font-weight="400" text-anchor="start" fill="black">Ø40</text>
+<line x1="186.000" y1="46.000" x2="126.000" y2="47.560" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="126.000,47.560 127.651,48.278 127.611,46.757" fill="black" stroke="black" stroke-width="0.1"/>
+<line x1="186.000" y1="46.000" x2="188.000" y2="44.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="190.000" y="44.000" font-family="Arial, Helvetica, sans-serif" font-size="2.900" font-weight="400" text-anchor="start" fill="black">16 пазів, b=12</text>
+<line x1="196.172" y1="97.861" x2="182.225" y2="99.081" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="182.225,99.081 183.917,99.697 183.784,98.181" fill="black" stroke="black" stroke-width="0.1"/>
+<line x1="196.172" y1="97.861" x2="210.200" y2="76.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="212.200" y="76.000" font-family="Arial, Helvetica, sans-serif" font-size="2.900" font-weight="400" text-anchor="start" fill="black">Ø166</text>
+<line x1="171.108" y1="107.946" x2="157.161" y2="106.726" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="157.161,106.726 158.720,107.626 158.852,106.111" fill="black" stroke="black" stroke-width="0.1"/>
+<line x1="171.108" y1="107.946" x2="210.200" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="212.200" y="106.000" font-family="Arial, Helvetica, sans-serif" font-size="2.900" font-weight="400" text-anchor="start" fill="black">Ø92</text>
+<text x="244.000" y="62.000" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="400" text-anchor="middle" fill="black">Переріз А-А</text>
+<rect x="222.000" y="86.000" width="44.000" height="28.000" stroke="black" stroke-width="0.55" fill="none"/>
+<rect x="238.000" y="86.000" width="12.000" height="20.000" stroke="black" stroke-width="0.55" fill="none"/>
+<line x1="222.000" y1="106.000" x2="222.000" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="222.000" y1="108.600" x2="224.600" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="222.000" y1="111.200" x2="227.200" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="222.000" y1="113.800" x2="229.800" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="224.400" y1="114.000" x2="232.400" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="227.000" y1="114.000" x2="235.000" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="229.600" y1="114.000" x2="237.600" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="232.200" y1="114.000" x2="240.200" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="234.800" y1="114.000" x2="242.800" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="237.400" y1="114.000" x2="245.400" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="240.000" y1="114.000" x2="248.000" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="242.600" y1="114.000" x2="250.600" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="245.200" y1="114.000" x2="253.200" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="247.800" y1="114.000" x2="255.800" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="250.400" y1="114.000" x2="258.400" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="253.000" y1="114.000" x2="261.000" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="255.600" y1="114.000" x2="263.600" y2="106.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="258.200" y1="114.000" x2="266.000" y2="106.200" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="260.800" y1="114.000" x2="266.000" y2="108.800" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="263.400" y1="114.000" x2="266.000" y2="111.400" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="266.000" y1="114.000" x2="266.000" y2="114.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="222.000" y1="114.000" x2="222.000" y2="124.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="266.000" y1="114.000" x2="266.000" y2="124.000" stroke="black" stroke-width="0.32" fill="none"/>
+<line x1="222.000" y1="124.000" x2="266.000" y2="124.000" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="266.000,124.000 264.369,123.239 264.369,124.761" fill="black" stroke="black" stroke-width="0.1"/>
+<line x1="266.000" y1="124.000" x2="222.000" y2="124.000" stroke="black" stroke-width="0.32" fill="none"/>
+<polygon points="222.000,124.000 223.631,124.761 223.631,123.239" fill="black" stroke="black" stroke-width="0.1"/>
+<text x="244.000" y="121.800" font-family="Arial, Helvetica, sans-serif" font-size="2.800" font-weight="400" text-anchor="middle" fill="black">10</text>
+<line x1="56.800" y1="104.000" x2="195.200" y2="104.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="51.800" y="100.000" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="400" text-anchor="start" fill="black">А</text>
+<text x="197.200" y="100.000" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="400" text-anchor="start" fill="black">А</text>
+<rect x="220.000" y="135.000" width="58.000" height="33.000" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="249.000" y="142.000" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="400" text-anchor="middle" fill="black">Параметри</text>
+<text x="224.000" y="148.000" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">D = 180</text>
+<text x="224.000" y="151.510" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">d = 40</text>
+<text x="224.000" y="155.020" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">z = 16</text>
+<text x="224.000" y="158.530" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="400" text-anchor="start" fill="black">b = 12</text>
+</svg>

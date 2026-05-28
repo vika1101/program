@@ -1,0 +1,10 @@
+{
+  "outer_diameter": 140,
+  "inner_diameter": 52,
+  "bolt_circle_diameter": 106,
+  "bolt_hole_diameter": 12,
+  "bolt_count": 8,
+  "thickness": 14,
+  "scale": "1:2",
+  "material": "Сталь 20"
+}

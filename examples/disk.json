@@ -1,0 +1,12 @@
+{
+  "outer_diameter": 180,
+  "inner_diameter": 40,
+  "slot_count": 16,
+  "slot_inner_diameter": 92,
+  "slot_outer_diameter": 166,
+  "slot_width": 12,
+  "slot_neck": 5,
+  "thickness": 10,
+  "scale": "1:2",
+  "material": "Сталь 40Х"
+}
